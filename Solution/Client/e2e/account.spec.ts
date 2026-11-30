@@ -1,13 +1,11 @@
 import { test, expect } from '@playwright/test';
 
 // Sumaiya's test
-/*
 test('checkout requires login', async ({ page }) => {
   await page.goto('/checkout');
 
   await expect(page).toHaveURL(/\/account\/login\?returnUrl=%2Fcheckout/);
 });
-*/
 
 /* Yash's test
 test('login form rejects an invalid email', async ({ page }) => {
