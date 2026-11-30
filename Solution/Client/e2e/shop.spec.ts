@@ -25,11 +25,11 @@ test.describe('Shop', () => {
 */
 
   // Nihal's test
-/*
+
   test('adding a product updates the basket badge', async ({ page }) => {
     await page.getByRole('button', { name: 'Add to basket' }).first().click();
 
     await expect(page.getByRole('link', { name: 'Basket, 1 items' })).toBeVisible();
   });
-*/  
+  
 });
